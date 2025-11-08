@@ -1,13 +1,36 @@
 {
   "nodes": [
-    {"name": "func_c", "file_line": 3, "file": "python/project5/main.py"},
-    {"name": "func_b", "file_line": 6, "file": "python/project5/main.py"},
-    {"name": "func_a", "file_line": 9, "file": "python/project5/main.py"},
-    {"name": "main", "file_line": 12, "file": "python/project5/main.py"}
+    {
+      "name": "func_c",
+      "file_line": 3,
+      "file": "main.py"
+    },
+    {
+      "name": "func_b",
+      "file_line": 6,
+      "file": "main.py"
+    },
+    {
+      "name": "func_a",
+      "file_line": 9,
+      "file": "main.py"
+    },
+    {
+      "name": "main",
+      "file_line": 12,
+      "file": "main.py"
+    }
   ],
   "edges": {
-    "python/project5/main.py:12:main": ["python/project5/main.py:9:func_a", "python/project5/main.py:6:func_b"],
-    "python/project5/main.py:9:func_a": ["python/project5/main.py:6:func_b"],
-    "python/project5/main.py:6:func_b": ["python/project5/main.py:3:func_c"]
+    "main.py:12:main": [
+      "main.py:9:func_a",
+      "main.py:6:func_b"
+    ],
+    "main.py:9:func_a": [
+      "main.py:6:func_b"
+    ],
+    "main.py:6:func_b": [
+      "main.py:3:func_c"
+    ]
   }
 }

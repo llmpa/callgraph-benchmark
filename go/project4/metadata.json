@@ -1,13 +1,36 @@
 {
   "nodes": [
-    {"name": "funcC", "file_line": 5, "file": "go/project4/main.go"},
-    {"name": "funcB", "file_line": 9, "file": "go/project4/main.go"},
-    {"name": "funcA", "file_line": 13, "file": "go/project4/main.go"},
-    {"name": "main", "file_line": 17, "file": "go/project4/main.go"}
+    {
+      "name": "funcC",
+      "file_line": 5,
+      "file": "main.go"
+    },
+    {
+      "name": "funcB",
+      "file_line": 9,
+      "file": "main.go"
+    },
+    {
+      "name": "funcA",
+      "file_line": 13,
+      "file": "main.go"
+    },
+    {
+      "name": "main",
+      "file_line": 17,
+      "file": "main.go"
+    }
   ],
   "edges": {
-    "go/project4/main.go:17:main": ["go/project4/main.go:13:funcA", "go/project4/main.go:9:funcB"],
-    "go/project4/main.go:13:funcA": ["go/project4/main.go:9:funcB"],
-    "go/project4/main.go:9:funcB": ["go/project4/main.go:5:funcC"]
+    "main.go:17:main": [
+      "main.go:13:funcA",
+      "main.go:9:funcB"
+    ],
+    "main.go:13:funcA": [
+      "main.go:9:funcB"
+    ],
+    "main.go:9:funcB": [
+      "main.go:5:funcC"
+    ]
   }
 }

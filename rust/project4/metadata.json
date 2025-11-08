@@ -1,13 +1,36 @@
 {
   "nodes": [
-    {"name": "func_c", "file_line": 2, "file": "rust/project4/main.rs"},
-    {"name": "func_b", "file_line": 6, "file": "rust/project4/main.rs"},
-    {"name": "func_a", "file_line": 10, "file": "rust/project4/main.rs"},
-    {"name": "main", "file_line": 14, "file": "rust/project4/main.rs"}
+    {
+      "name": "func_c",
+      "file_line": 2,
+      "file": "main.rs"
+    },
+    {
+      "name": "func_b",
+      "file_line": 6,
+      "file": "main.rs"
+    },
+    {
+      "name": "func_a",
+      "file_line": 10,
+      "file": "main.rs"
+    },
+    {
+      "name": "main",
+      "file_line": 14,
+      "file": "main.rs"
+    }
   ],
   "edges": {
-    "rust/project4/main.rs:14:main": ["rust/project4/main.rs:10:func_a", "rust/project4/main.rs:6:func_b"],
-    "rust/project4/main.rs:10:func_a": ["rust/project4/main.rs:6:func_b"],
-    "rust/project4/main.rs:6:func_b": ["rust/project4/main.rs:2:func_c"]
+    "main.rs:14:main": [
+      "main.rs:10:func_a",
+      "main.rs:6:func_b"
+    ],
+    "main.rs:10:func_a": [
+      "main.rs:6:func_b"
+    ],
+    "main.rs:6:func_b": [
+      "main.rs:2:func_c"
+    ]
   }
 }
