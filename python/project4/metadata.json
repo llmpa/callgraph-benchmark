@@ -1,0 +1,13 @@
+{
+  "nodes": [
+    {"name": "func_c", "file_line": 3, "file": "python/project4/main.py"},
+    {"name": "func_b", "file_line": 6, "file": "python/project4/main.py"},
+    {"name": "func_a", "file_line": 9, "file": "python/project4/main.py"},
+    {"name": "main", "file_line": 12, "file": "python/project4/main.py"}
+  ],
+  "edges": {
+    "python/project4/main.py:12:main": ["python/project4/main.py:9:func_a", "python/project4/main.py:6:func_b"],
+    "python/project4/main.py:9:func_a": ["python/project4/main.py:6:func_b"],
+    "python/project4/main.py:6:func_b": ["python/project4/main.py:3:func_c"]
+  }
+}

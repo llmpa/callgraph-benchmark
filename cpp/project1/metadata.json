@@ -1,0 +1,13 @@
+{
+  "nodes": [
+    {"name": "func_c", "file_line": 4, "file": "cpp/project1/main.cpp"},
+    {"name": "func_b", "file_line": 8, "file": "cpp/project1/main.cpp"},
+    {"name": "func_a", "file_line": 12, "file": "cpp/project1/main.cpp"},
+    {"name": "main", "file_line": 16, "file": "cpp/project1/main.cpp"}
+  ],
+  "edges": {
+    "cpp/project1/main.cpp:16:main": ["cpp/project1/main.cpp:12:func_a", "cpp/project1/main.cpp:8:func_b"],
+    "cpp/project1/main.cpp:12:func_a": ["cpp/project1/main.cpp:8:func_b"],
+    "cpp/project1/main.cpp:8:func_b": ["cpp/project1/main.cpp:4:func_c"]
+  }
+}
